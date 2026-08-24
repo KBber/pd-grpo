@@ -1,5 +1,7 @@
 # pd-grpo 🎮
 
+**[English documentation (academic)](README_EN.md)**
+
 > **Can a small LLM rediscover the Nash Equilibrium — just by playing?**
 >
 > 我用 GRPO 强化学习微调了一个 0.5B 的小模型，让它和 5 种经典博弈策略打囚徒困境。
