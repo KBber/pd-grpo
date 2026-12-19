@@ -1,5 +1,11 @@
 # pd-grpo 🎮
 
+**囚徒困境策略学习 · GRPO**
+
+Windows 在仓库根目录运行 [`tools/start.cmd`](tools/start.cmd)，创建 .venv、安装依赖并检查冲突，不自动训练或调用外部服务。
+
+从 [`src/probe_baseline_pd.py`](src/probe_baseline_pd.py) 开始。先按下文配置匹配的 CUDA 与 PyTorch，再记录基线、随机种子与评测轮数。 [协作与版本规范](AGENTS.md)
+
 **[English documentation (academic)](README_EN.md)**
 
 > **Can a small LLM rediscover the Nash Equilibrium — just by playing?**
